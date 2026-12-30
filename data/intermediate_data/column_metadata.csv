@@ -1,0 +1,45 @@
+Column Name,Unit,Description
+BCIT,"Index, 2015 = 100, seasonally adjusted",Business Climate
+BSIT,"Index, 2015 = 100, seasonally adjusted",Business Situation
+BEIT,"Index, 2015 = 100, seasonally adjusted",Business Expectations
+BCIT_B,"Balances, seasonally adjusted",Business Climate
+BSIT_B,"Balances, seasonally adjusted",Business Situation
+BEIT_B,"Balances, seasonally adjusted",Business Expectations
+BCM_B,"Balances, seasonally adjusted",Business Climate
+BSM_B,"Balances, seasonally adjusted",Business Situation
+BEM_B,"Balances, seasonally adjusted",Business Expectations
+BCS_B,"Balances, seasonally adjusted",Business Climate
+BSS_B,"Balances, seasonally adjusted",Business Situation
+BES_B,"Balances, seasonally adjusted",Business Expectations
+BCT_B,"Balances, seasonally adjusted",Business Climate
+BST_B,"Balances, seasonally adjusted",Business Situation
+BET_B,"Balances, seasonally adjusted",Business Expectations
+BCW_B,"Balances, seasonally adjusted",Business Climate
+BSW_B,"Balances, seasonally adjusted",Business Situation
+BEW_B,"Balances, seasonally adjusted",Business Expectations
+BCR_B,"Balances, seasonally adjusted",Business Climate
+BSR_B,"Balances, seasonally adjusted",Business Situation
+BER_B,"Balances, seasonally adjusted",Business Expectations
+BCC_B,"Balances, seasonally adjusted",Business Climate
+BSC_B,"Balances, seasonally adjusted",Business Situation
+BEC_B,"Balances, seasonally adjusted",Business Expectations
+M2,Monetary aggregate M2 / Not applicable / Monetary and Financial Institutions (MFIs) / Counterparty: Non-MFIs excluding central government based Euro area (changing composition) / Outstanding amounts at the end of the period (stocks) / Calendar and seasonally adjusted Source: Bundesbank,billion Euro
+M3,,"Monetary aggregate M3, adjusted for repos with CCPs / Not applicable / Monetary and Financial Institutions (MFIs) / Counterparty: Non-MFIs excluding central government based Euro area (changing composition) / Outstanding amounts at the end of the period (stocks) / Calendar and seasonally adjusted"
+CNB,,
+MIII,,
+OS,,
+TE,,
+PII,,
+PIMI,,
+PIIG,,
+PICG,,
+PIDG,,
+PINDG,,
+PIE,,
+CI,,
+VINOMCS,,
+CPIF,,
+CPIO,,
+IR_US,,
+EXR,,
+UNE_T_15_64,,

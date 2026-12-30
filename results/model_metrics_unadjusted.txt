@@ -1,0 +1,17 @@
+============================================================
+ElasticNet Model Metrics - UNADJUSTED
+============================================================
+
+TRAINING SET METRICS:
+  MSE (Mean Squared Error):  3456050.5624
+  RMSE (Root Mean Squared Error): 1859.0456
+  MAE (Mean Absolute Error): 1455.2242
+  MAPE (Mean Absolute Percentage Error): 0.0019%
+  R² Score: 0.9997
+
+TEST SET METRICS:
+  MSE (Mean Squared Error):  419882101.3067
+  RMSE (Root Mean Squared Error): 20491.0249
+  MAE (Mean Absolute Error): 18082.5489
+  MAPE (Mean Absolute Percentage Error): 0.0167%
+  R² Score: 0.3986

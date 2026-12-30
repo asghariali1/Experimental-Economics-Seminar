@@ -1,0 +1,17 @@
+============================================================
+ElasticNet Model Metrics - UNADJUSTED_COVID
+============================================================
+
+TRAINING SET METRICS:
+  MSE (Mean Squared Error):  5124504.7051
+  RMSE (Root Mean Squared Error): 2263.7369
+  MAE (Mean Absolute Error): 1775.6472
+  MAPE (Mean Absolute Percentage Error): 0.0023%
+  R² Score: 0.9998
+
+TEST SET METRICS:
+  MSE (Mean Squared Error):  6451609030.9565
+  RMSE (Root Mean Squared Error): 80321.9088
+  MAE (Mean Absolute Error): 61566.9940
+  MAPE (Mean Absolute Percentage Error): 0.0742%
+  R² Score: -2.9098
